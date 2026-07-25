@@ -5,7 +5,7 @@ Welcome to **VISTRO E-Commerce**! This is a modern, full-stack web application d
 ## 📸 Project Screenshots
 
 ### Website Preview
-![Website Preview](./public/images/preview.png)
+![Website Preview]("C:\Users\rahul\OneDrive\Pictures\Screenshots\Screenshot 2026-07-25 145613.png")
 
 ### Code / Architecture
 ![Code Snippet](./public/images/code_preview.jpg)
