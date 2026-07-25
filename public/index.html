@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Dev Project</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; background: #f4f4f9; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 5px; border: none; background: #007bff; color: white; }
+        #response { margin-top: 20px; font-weight: bold; color: #333; }
+    </style>
+</head>
+<body>
+
+    <h1>Connect Frontend to Backend</h1>
+    <button id="connectBtn">Fetch Data from Backend</button>
+    <div id="response">Click the button to test the connection...</div>
+
+    <script>
+        document.getElementById('connectBtn').addEventListener('click', async () => {
+            const responseDiv = document.getElementById('response');
+            responseDiv.innerText = "Connecting...";
+
+            try {
+                // Fetching from our local Node.js server endpoint
+                const response = await fetch('/api/message');
+                const data = await response.json();
+                
+                // Display the data on the page
+                responseDiv.innerText = data.text;
+            } catch (error) {
+                responseDiv.innerText = "Error connecting to the backend. Is the server running?";
+                console.error("Connection error:", error);
+            }
+        });
+    </script>
+</body>
+</html>

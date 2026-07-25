@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Aether Pro Headphones",
+    "description": "Premium active noise-canceling wireless headphones.",
+    "longDescription": "Experience acoustic perfection with the Aether Pro. Engineered with custom 40mm dynamic drivers, it delivers breathtaking sound resolution, deep warm bass, and crystal clear highs. Featuring hybrid active noise cancellation (ANC), 40-hour battery life, plush memory foam earcups, and bluetooth 5.2 multipoint connectivity.",
+    "price": 299,
+    "category": "Electronics",
+    "rating": 4.8,
+    "numReviews": 128,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 15
+  },
+  {
+    "name": "Chronos Smart Watch",
+    "description": "Elegant health tracking smartwatch with sapphire glass.",
+    "longDescription": "The Chronos watch blends classic horology with modern health intelligence. Enclosed in a cold-forged 316L stainless steel case with scratch-resistant sapphire crystal, it boasts a vibrant always-on AMOLED display, heart rate and SpO2 tracking, stress analysis, 5ATM water resistance, and a premium titanium link band.",
+    "price": 249,
+    "category": "Electronics",
+    "rating": 4.6,
+    "numReviews": 95,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 20
+  },
+  {
+    "name": "Keystone Mechanical Keyboard",
+    "description": "Hot-swappable compact mechanical keyboard with wooden base.",
+    "longDescription": "Elevate your typing experience. The Keystone features a solid walnut wood chassis, Gateron Brown tactile switches, double-shot PBT keycaps with custom layout, per-key RGB backlighting, and a hot-swappable PCB so you can switch keys seamlessly without soldering.",
+    "price": 189,
+    "category": "Workspace",
+    "rating": 4.9,
+    "numReviews": 74,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 8
+  },
+  {
+    "name": "Solstice Desk Lamp",
+    "description": "Dimmable brass minimalist architectural desk lamp.",
+    "longDescription": "A sculptural design statement for your desk. Crafted from solid hand-finished brass, the Solstice Desk Lamp projects warm, non-flickering, color-accurate light (95+ CRI) that reduces eye strain. Features a stepless touch dimmer, an adjustable head rotating 180 degrees, and a heavy integrated marble base.",
+    "price": 145,
+    "category": "Workspace",
+    "rating": 4.5,
+    "numReviews": 42,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 12
+  },
+  {
+    "name": "Nomad Leather Wallet",
+    "description": "Minimalist slim RFID-blocking full-grain leather wallet.",
+    "longDescription": "Handcrafted from Horween full-grain vegetable-tanned leather, the Nomad wallet offers a ultra-slim profile while comfortably holding 8 cards and folded bills. Features advanced RFID-blocking security, custom quick-access thumb slots, and precise hand-stitched nylon threading that ages into a beautiful unique patina.",
+    "price": 75,
+    "category": "Lifestyle",
+    "rating": 4.7,
+    "numReviews": 154,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1588444839799-eb08f9f886f3?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 35
+  },
+  {
+    "name": "Polaris Insulated Flask",
+    "description": "Double-wall stainless steel vacuum flask with magnetic lid.",
+    "longDescription": "Keep your beverages ice cold for up to 24 hours or steaming hot for 12 hours. Constructed from kitchen-grade 18/8 stainless steel, Polaris is BPA-free, sweat-proof, finished in a durable scratch-resistant matte powder coat, and fitted with an innovative magnetic leak-proof cap that sticks to the collar when drinking.",
+    "price": 40,
+    "category": "Lifestyle",
+    "rating": 4.4,
+    "numReviews": 210,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=800&auto=format&fit=crop&q=60"
+    ],
+    "stock": 50
+  }
+]

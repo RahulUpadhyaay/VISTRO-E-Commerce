@@ -1,0 +1,315 @@
+{
+  "users": [
+    {
+      "_id": "local_air12nuph",
+      "name": "Luxe Administrator",
+      "email": "admin@gravity.com",
+      "password": "$2b$10$yzsQDQSfsdjp6XbXiAnF2OosK3h9DdnMd0XFwp3Y1lpmirpFlNtNO",
+      "isAdmin": true,
+      "createdAt": "2026-05-29T16:03:19.480Z",
+      "updatedAt": "2026-05-29T16:03:19.480Z"
+    },
+    {
+      "_id": "local_yvjvrfm89",
+      "name": "Julian Veloce",
+      "email": "customer@gravity.com",
+      "password": "$2b$10$ekbWL.es2UTgbJrapiTTgO.luvTzYqodzXROJ.oYDhLN3SLR0reAq",
+      "isAdmin": false,
+      "createdAt": "2026-05-29T16:03:19.564Z",
+      "updatedAt": "2026-05-29T16:03:19.564Z"
+    },
+    {
+      "_id": "local_0zxq9slny",
+      "name": "qwdeew",
+      "email": "vsdvsv@gmail.com",
+      "password": "$2b$10$GxG5TJlA4ZUCKMEmXBTi3O/GLNsDIe5K6iddamb1FYkGNiNVlg7O.",
+      "isAdmin": false,
+      "createdAt": "2026-05-29T16:05:44.484Z",
+      "updatedAt": "2026-05-29T16:05:44.484Z"
+    },
+    {
+      "_id": "local_0sijtbt3v",
+      "name": "rahul uoadhyay",
+      "email": "rahul@gmail.com",
+      "password": "$2b$10$3s1tToSwQVz5W1sgPMgF4.MRXPI073FjgSdJkGO.VXi7ezZPvHAVq",
+      "isAdmin": false,
+      "createdAt": "2026-07-24T18:31:47.442Z",
+      "updatedAt": "2026-07-24T18:31:47.443Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "local_ans6334a2",
+      "name": "Aether Pro Headphones",
+      "description": "Premium active noise-canceling wireless headphones.",
+      "longDescription": "Experience acoustic perfection with the Aether Pro. Engineered with custom 40mm dynamic drivers, it delivers breathtaking sound resolution, deep warm bass, and crystal clear highs. Featuring hybrid active noise cancellation (ANC), 40-hour battery life, plush memory foam earcups, and bluetooth 5.2 multipoint connectivity.",
+      "price": 299,
+      "category": "Electronics",
+      "rating": 3,
+      "numReviews": 1,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 15,
+      "createdAt": "2026-05-29T16:03:19.377Z",
+      "updatedAt": "2026-07-24T19:13:18.301Z",
+      "reviews": [
+        {
+          "userId": "local_yvjvrfm89",
+          "userName": "Julian Veloce",
+          "rating": 3,
+          "comment": "good product",
+          "createdAt": "2026-07-24T19:13:18.286Z"
+        }
+      ]
+    },
+    {
+      "_id": "local_0mujyr3hr",
+      "name": "Chronos Smart Watch",
+      "description": "Elegant health tracking smartwatch with sapphire glass.",
+      "longDescription": "The Chronos watch blends classic horology with modern health intelligence. Enclosed in a cold-forged 316L stainless steel case with scratch-resistant sapphire crystal, it boasts a vibrant always-on AMOLED display, heart rate and SpO2 tracking, stress analysis, 5ATM water resistance, and a premium titanium link band.",
+      "price": 249,
+      "category": "Electronics",
+      "rating": 4.6,
+      "numReviews": 95,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 20,
+      "createdAt": "2026-05-29T16:03:19.378Z",
+      "updatedAt": "2026-05-29T16:03:19.378Z"
+    },
+    {
+      "_id": "local_ug3bwozam",
+      "name": "Keystone Mechanical Keyboard",
+      "description": "Hot-swappable compact mechanical keyboard with wooden base.",
+      "longDescription": "Elevate your typing experience. The Keystone features a solid walnut wood chassis, Gateron Brown tactile switches, double-shot PBT keycaps with custom layout, per-key RGB backlighting, and a hot-swappable PCB so you can switch keys seamlessly without soldering.",
+      "price": 189,
+      "category": "Workspace",
+      "rating": 4.9,
+      "numReviews": 74,
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 8,
+      "createdAt": "2026-05-29T16:03:19.379Z",
+      "updatedAt": "2026-05-29T16:03:19.379Z"
+    },
+    {
+      "_id": "local_d3qj93487",
+      "name": "Solstice Desk Lamp",
+      "description": "Dimmable brass minimalist architectural desk lamp.",
+      "longDescription": "A sculptural design statement for your desk. Crafted from solid hand-finished brass, the Solstice Desk Lamp projects warm, non-flickering, color-accurate light (95+ CRI) that reduces eye strain. Features a stepless touch dimmer, an adjustable head rotating 180 degrees, and a heavy integrated marble base.",
+      "price": 145,
+      "category": "Workspace",
+      "rating": 4.5,
+      "numReviews": 42,
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 12,
+      "createdAt": "2026-05-29T16:03:19.380Z",
+      "updatedAt": "2026-05-29T16:03:19.380Z"
+    },
+    {
+      "_id": "local_mvhz5v3br",
+      "name": "Nomad Leather Wallet",
+      "description": "Minimalist slim RFID-blocking full-grain leather wallet.",
+      "longDescription": "Handcrafted from Horween full-grain vegetable-tanned leather, the Nomad wallet offers a ultra-slim profile while comfortably holding 8 cards and folded bills. Features advanced RFID-blocking security, custom quick-access thumb slots, and precise hand-stitched nylon threading that ages into a beautiful unique patina.",
+      "price": 75,
+      "category": "Lifestyle",
+      "rating": 4.7,
+      "numReviews": 154,
+      "images": [
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1588444839799-eb08f9f886f3?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 35,
+      "createdAt": "2026-05-29T16:03:19.380Z",
+      "updatedAt": "2026-05-29T16:03:19.380Z"
+    },
+    {
+      "_id": "local_vefc796sn",
+      "name": "Polaris Insulated Flask",
+      "description": "Double-wall stainless steel vacuum flask with magnetic lid.",
+      "longDescription": "Keep your beverages ice cold for up to 24 hours or steaming hot for 12 hours. Constructed from kitchen-grade 18/8 stainless steel, Polaris is BPA-free, sweat-proof, finished in a durable scratch-resistant matte powder coat, and fitted with an innovative magnetic leak-proof cap that sticks to the collar when drinking.",
+      "price": 40,
+      "category": "Lifestyle",
+      "rating": 4.4,
+      "numReviews": 210,
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=800&auto=format&fit=crop&q=60"
+      ],
+      "stock": 50,
+      "createdAt": "2026-05-29T16:03:19.381Z",
+      "updatedAt": "2026-05-29T16:03:19.381Z"
+    }
+  ],
+  "carts": [
+    {
+      "_id": "local_77dehoqzh",
+      "userId": "local_0zxq9slny",
+      "items": [],
+      "createdAt": "2026-05-29T16:05:44.557Z",
+      "updatedAt": "2026-05-29T16:06:44.585Z"
+    },
+    {
+      "_id": "local_roon7yg3d",
+      "userId": "local_air12nuph",
+      "items": [],
+      "createdAt": "2026-05-29T16:47:47.675Z",
+      "updatedAt": "2026-05-29T16:47:47.675Z"
+    },
+    {
+      "_id": "local_xb42kel2g",
+      "userId": "local_yvjvrfm89",
+      "items": [],
+      "createdAt": "2026-07-24T15:49:14.961Z",
+      "updatedAt": "2026-07-24T19:06:59.078Z"
+    },
+    {
+      "_id": "local_ets1c88dk",
+      "userId": "local_0sijtbt3v",
+      "items": [],
+      "createdAt": "2026-07-24T18:31:47.521Z",
+      "updatedAt": "2026-07-24T18:32:31.744Z"
+    }
+  ],
+  "addresses": [
+    {
+      "_id": "local_il72bjlmo",
+      "userId": "local_0zxq9slny",
+      "street": "sevewvewewe",
+      "city": "vdvw",
+      "state": "svve",
+      "zipCode": "2412414",
+      "country": "vvewfew",
+      "isDefault": true,
+      "createdAt": "2026-05-29T16:06:39.485Z",
+      "updatedAt": "2026-05-29T16:06:39.485Z"
+    },
+    {
+      "_id": "local_g4p0ubk91",
+      "userId": "local_0sijtbt3v",
+      "street": "scldsck",
+      "city": "ckjdsc",
+      "state": "ckjsdc",
+      "zipCode": "998998",
+      "country": "india",
+      "isDefault": true,
+      "createdAt": "2026-07-24T18:32:27.373Z",
+      "updatedAt": "2026-07-24T18:32:27.373Z"
+    },
+    {
+      "_id": "local_wks9vbwao",
+      "userId": "local_yvjvrfm89",
+      "street": "varanasi",
+      "city": "vns",
+      "state": "up",
+      "zipCode": "201311",
+      "country": "india",
+      "isDefault": true,
+      "createdAt": "2026-07-24T19:06:55.194Z",
+      "updatedAt": "2026-07-24T19:06:55.194Z"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "local_xya2an90d",
+      "userId": "local_0zxq9slny",
+      "userName": "qwdeew",
+      "userEmail": "vsdvsv@gmail.com",
+      "items": [
+        {
+          "productId": "local_mvhz5v3br",
+          "name": "Nomad Leather Wallet",
+          "price": 75,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&auto=format&fit=crop&q=60"
+        },
+        {
+          "productId": "local_d3qj93487",
+          "name": "Solstice Desk Lamp",
+          "price": 145,
+          "quantity": 3,
+          "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=60"
+        }
+      ],
+      "shippingAddress": {
+        "street": "sevewvewewe",
+        "city": "vdvw",
+        "state": "svve",
+        "zipCode": "2412414",
+        "country": "vvewfew"
+      },
+      "subtotal": 510,
+      "tax": 40.8,
+      "total": 550.8,
+      "status": "Processing",
+      "createdAt": "2026-05-29T16:06:44.583Z",
+      "updatedAt": "2026-05-29T16:06:44.583Z"
+    },
+    {
+      "_id": "local_7gvm9hntl",
+      "userId": "local_0sijtbt3v",
+      "userName": "rahul uoadhyay",
+      "userEmail": "rahul@gmail.com",
+      "items": [
+        {
+          "productId": "local_0mujyr3hr",
+          "name": "Chronos Smart Watch",
+          "price": 249,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=60"
+        }
+      ],
+      "shippingAddress": {
+        "street": "scldsck",
+        "city": "ckjdsc",
+        "state": "ckjsdc",
+        "zipCode": "998998",
+        "country": "india"
+      },
+      "subtotal": 498,
+      "tax": 39.84,
+      "total": 537.84,
+      "status": "Processing",
+      "createdAt": "2026-07-24T18:32:31.739Z",
+      "updatedAt": "2026-07-24T18:32:31.739Z"
+    },
+    {
+      "_id": "local_phc2tf1xy",
+      "userId": "local_yvjvrfm89",
+      "userName": "Julian Veloce",
+      "userEmail": "customer@gravity.com",
+      "items": [
+        {
+          "productId": "local_ans6334a2",
+          "name": "Aether Pro Headphones",
+          "price": 299,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=60"
+        }
+      ],
+      "shippingAddress": {
+        "street": "varanasi",
+        "city": "vns",
+        "state": "up",
+        "zipCode": "201311",
+        "country": "india"
+      },
+      "subtotal": 299,
+      "tax": 23.92,
+      "total": 322.92,
+      "status": "Delivered",
+      "createdAt": "2026-07-24T19:06:59.075Z",
+      "updatedAt": "2026-07-24T19:12:51.346Z"
+    }
+  ]
+}
