@@ -4,13 +4,11 @@ Welcome to **VISTRO E-Commerce**! This is a modern, full-stack web application d
 
 ## 📸 Project Screenshots
 
-*(Replace these placeholders with actual screenshots of your project)*
-
 ### Website Preview
-![Website Preview](https://via.placeholder.com/800x400?text=Your+Website+Screenshot+Here)
+![Website Preview](./public/images/preview.png)
 
 ### Code / Architecture
-![Code Snippet](https://via.placeholder.com/800x400?text=Your+Code+Screenshot+Here)
+![Code Snippet](./public/images/code_preview.jpg)
 
 ---
 
